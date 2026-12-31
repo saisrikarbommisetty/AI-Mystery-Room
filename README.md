@@ -124,9 +124,6 @@ Open the local frontend URL displayed by Vite.
 7. Select the suspected culprit.
 8. Reveal the truth and view your investigation results.
 
-## 🏗️ Project Status
-
-🚧 Under Development
 
 ## 🔐 Security
 
