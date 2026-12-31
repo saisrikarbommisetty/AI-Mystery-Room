@@ -1,40 +1,145 @@
-# AI Mystery Room
+# 🔎 AI Mystery Room
 
-Interactive AI-powered mystery investigation platform built on the **MERN stack + Google Gemini AI**, following [spec.md](./spec.md) as the Single Source of Truth.
+**Every Mystery Has a Secret. Can You Find It?**
 
-## Project Structure
+AI Mystery Room is an AI-powered interactive investigation platform where users create fictional mystery scenarios and solve them by analyzing AI-generated evidence, investigating suspects, and identifying the actual culprit.
 
-- `backend/` — Express.js REST API (`/api/v1`), MongoDB/Mongoose models, 4-stage Gemini mystery generation engine, consistency validator, interchangeable media generation layer, deterministic accusation verification, and scoring engine.
-- `frontend/` — React.js (Vite + Tailwind CSS) cinematic detective UI with Homepage, Mystery Creation form, live Generation Progress, Investigation Room (Overview, Suspects, Evidence Viewer, Timeline, Interactive Investigation Board, Notes, AI Assistant & Hints, Final Accusation), and Results reveal report.
+## 🚀 Project Overview
 
-## Setup & Running Locally
+Users provide a short story or mystery scenario, and the AI generates a complete fictional investigation containing suspects, motives, clues, WhatsApp conversations, images, CCTV-style recordings, witness statements, and other supporting evidence.
 
-### 1. Backend
+Users investigate the case, connect clues, analyze evidence, and submit their final accusation to uncover the truth.
+
+## ✨ Key Features
+
+- 🕵️ AI-powered mystery generation.
+- 👥 Dynamic suspect creation.
+- 💬 AI-generated WhatsApp conversations.
+- 📸 AI-generated visual evidence.
+- 🎥 CCTV-style investigation evidence.
+- 📄 Digital investigation documents.
+- 🧩 Interactive evidence investigation.
+- 📅 Chronological crime timeline.
+- 🤖 AI investigation assistant.
+- 💡 Contextual investigation hints.
+- 🎯 Culprit selection and evaluation.
+- 🏆 Investigation scoring and final case report.
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- React.js
+- JavaScript
+- Tailwind CSS
+
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MongoDB
+- Mongoose
+
+**Artificial Intelligence**
+- Google Gemini API
+- AI-powered content and mystery generation
+- AI-generated visual evidence through compatible media services
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- MongoDB
+- Google Gemini API Key
+
+### Installation
+
+1. Clone the repository:
 
 ```bash
-cd backend
-cp .env.example .env
-# Edit .env and set MONGODB_URI and GEMINI_API_KEY
-npm install
-npm run dev
+git clone https://github.com/YOUR_USERNAME/ai-mystery-room.git
 ```
 
-The API runs on `http://localhost:5000/api/v1` (health check: `GET /api/v1/health`).
+2. Navigate to the project:
 
-### 2. Frontend
+```bash
+cd ai-mystery-room
+```
+
+3. Install frontend dependencies:
 
 ```bash
 cd frontend
-cp .env.example .env
 npm install
+```
+
+4. Install backend dependencies:
+
+```bash
+cd ../backend
+npm install
+```
+
+### Environment Variables
+
+Create a `.env` file inside the backend directory:
+
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+GEMINI_API_KEY=your_gemini_api_key
+JWT_SECRET=your_jwt_secret
+```
+
+Add any additional environment variables required by your configured media-generation providers.
+
+### Run the Application
+
+Start the backend:
+
+```bash
+cd backend
 npm run dev
 ```
 
-The app runs on `http://localhost:5173` and proxies `/api` requests to the backend.
+Start the frontend in another terminal:
 
-## Key Security Guarantees
+```bash
+cd frontend
+npm run dev
+```
 
-- `GEMINI_API_KEY` stays strictly on the backend.
-- `culpritId`, `culpritKey`, `hiddenTruth`, `hiddenSecrets`, and `isCritical` are excluded (`select: false` + explicit projection) from all pre-submission API responses.
-- Final accusation correctness is verified **deterministically** on the backend against the stored `culpritId`—never by Gemini.
-- Accusations are locked after one submission.
+Open the local frontend URL displayed by Vite.
+
+## 🎮 How It Works
+
+1. Enter a mystery scenario.
+2. Choose the mystery category and difficulty.
+3. Generate an AI-powered investigation.
+4. Explore suspects and available evidence.
+5. Analyze conversations, images, documents, and clues.
+6. Connect evidence and investigate the timeline.
+7. Select the suspected culprit.
+8. Reveal the truth and view your investigation results.
+
+## 🏗️ Project Status
+
+🚧 Under Development
+
+## 🔐 Security
+
+- API keys are stored in environment variables.
+- Sensitive mystery information is maintained on the backend.
+- Generated investigation content is fictional.
+
+## 👨‍💻 Author
+
+**Sai Srikar Bommisetty**
+
+GitHub: https://github.com/saisrikarbommisetty
+
+---
+
+*Don't just read a mystery. Investigate it. Solve it. Uncover the truth.*
