@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b0f14;
+    color: #f5f5f5;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+.font-evidence {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.investigation-grid-bg {
+  background-image:
+    linear-gradient(rgba(48, 59, 72, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(48, 59, 72, 0.22) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Custom subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f14;
+}
+::-webkit-scrollbar-thumb {
+  background: #303b48;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #485669;
+}
